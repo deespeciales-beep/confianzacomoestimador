@@ -1,4 +1,4 @@
-Registro de verificación de fuentes del trabajo "Poder derivado y poder colectivo: el acuerdo comercial entre la Argentina y Estados Unidos de 2026 frente al Mercosur y Brasil", de Claudio Andrés Spinelli.
+Registro de verificación de fuentes del trabajo "Poder derivado y poder colectivo: el acuerdo comercial entre la Argentina y Estados Unidos de 2026 frente al Mercosur y Brasil", de Andy Spinelli.
 
 El archivo "registro de verificacion.csv" dice, para cada fuente primaria, qué parte se leyó, qué se verificó y qué queda sin verificar. Se registran aquí las lecturas de la etapa final del trabajo (diciembre de 2026); las fuentes marcadas como verificadas en una etapa anterior no se recotejaron en esa etapa y se recotejarán antes de la versión final.
 
