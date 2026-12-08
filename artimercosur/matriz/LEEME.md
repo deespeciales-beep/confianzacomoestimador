@@ -1,6 +1,6 @@
 Matriz de unidades del Acuerdo sobre Comercio e Inversiones Recíprocos entre la Argentina y Estados Unidos
 
-Material complementario del trabajo "Poder derivado y poder colectivo: el acuerdo comercial entre la Argentina y Estados Unidos de 2026 frente al Mercosur y Brasil", de Claudio Andrés Spinelli.
+Material complementario del trabajo "Poder derivado y poder colectivo: el acuerdo comercial entre la Argentina y Estados Unidos de 2026 frente al Mercosur y Brasil", de Andy Spinelli.
 
 El archivo "matriz de unidades.csv" contiene 158 filas: las 128 unidades del texto principal y del anexo III del texto revisado (45 del texto principal, 73 del cuerpo del anexo III y 10 de su apéndice) y las 30 unidades del anexo I. Cada fila trae el texto de la unidad tal como figura en el original en inglés, para que cada codificación pueda cotejarse sin abrir el acuerdo.
 
